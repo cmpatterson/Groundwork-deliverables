@@ -11,6 +11,10 @@ library(tidyr)
 
 setwd("//Client/C$/Users/chloepatterson/Documents/school/UW/flood class")
 
+# this data comes from running the overlap tool in QGIS when census block data and 
+# innundation extents are both mapped
+#census block level data is avaible in the groundwork.deliverables file 
+
 yonkers_ida <- read.csv("Overlap_Data_Yonkers_Ida.csv")
 yonkers_extreme_rainfall <- read.csv("Overlap_Data_Yonkers_ExtremeRainfall.csv")
 elizabeth_ida <- read.csv("Overlap_Data_Elizabeth_Ida.csv")

@@ -141,8 +141,6 @@ tract_df_csv_1 <- tract_df %>%
 
 write.csv(tract_df_csv_1, file = "//Client/C$/Users/chloepatterson/Documents/school/UW/flood class/city_tract_demographics.csv", row.names = FALSE)
 
-# percent change over time population 
-
 #load data
 setwd("//Client/C$/Users/chloepatterson/Documents/school/UW/flood class")
 
@@ -229,22 +227,3 @@ combined_df <- rbind(tot_liz, tot_mil, tot_yonk)
 
 view(combined_df)
 
-# repeat everything with 2010 data
-
-#make tibble into a table
-combined_df %>%
-  gt() %>%
-  tab_header(
-    title = md("CityCat Urban Flood Model Impacted Population Data ")
-  ) %>%
-  cols_label(
-    city = "City",
-    total_pop = "Total Population",
-    prop_pop_in_flood = "Proportion of Total Population in the Flood Zone (Affected Population)",
-    prop_flood_area_min = "Proportion of Affected Population that are Racial or Ethnic Minorities"
-    
-  ) %>%
-  tab_options(
-    table.width = pct(100),
-    heading.background.color = "gray95"
-  )
