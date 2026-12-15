@@ -1,5 +1,5 @@
 # Groundwork-deliverables
-This repository provides the necessary files for the population/demographic information and proxy validation segments of the final project deliverables. 
+This repository provides the necessary files for the population/demographic information and proxy validation segments of the final project deliverables. The proxy validation guide provides an overview for the data sources used to validate the CityCat model, and the ESRI project package provides visualization of these different validation sources and some population data from the census. More detailed descriptions of the included code are below. 
 
 # groundwork descriptives notes
 The purpose of this file is to download and clean the census block data that will be used to conduct population exposure estimates. Census block data for this project (and any other sites of future interest for groundwork) can be downloaded at IPUMS USA, which has an interactive data extract tool that can be found at https://usa.ipums.org/usa/. This data can be merged with block shapefiles in QGIS and used to conduct overlap analysis to estimate population exposure. I have included the city demographics file that is the output of this code. 
